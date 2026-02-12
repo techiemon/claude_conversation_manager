@@ -1,0 +1,13 @@
+node_modules/
+.svelte-kit/
+build/
+ccm-data/
+.env
+.env.*
+*.db
+*.db-journal
+*.db-wal
+.DS_Store
+
+notes
+.claude
